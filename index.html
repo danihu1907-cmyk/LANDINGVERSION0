@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Abarrotes Reyes — Productos frescos, frutas, verduras y abarrotes de calidad para tu hogar."
+    />
+    <title>AbarrotesReyes</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Outfit: heading — DM Sans: body -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header" role="banner">
+      <div class="container header__inner">
+        <a
+          href="#inicio"
+          class="logo"
+          aria-label="Ir al inicio de AbarrotesReyes"
+        >
+          <span class="logo__text">Abarrotes</span
+          ><span class="logo__accent">Reyes</span>
+        </a>
+
+        <nav class="nav" role="navigation" aria-label="Navegación principal">
+          <ul class="nav__list">
+            <li><a href="#inicio" class="nav__link">Inicio</a></li>
+            <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+            <li><a href="#servicios" class="nav__link">Servicios</a></li>
+            <li><a href="#objetivos" class="nav__link">Objetivos</a></li>
+            <li><a href="#ofertas" class="nav__link">Ofertas</a></li>
+            <li><a href="#testimonios" class="nav__link">Testimonios</a></li>
+            <li><a href="#contacto" class="nav__link">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+        </button>
+      </div>
+
+      <nav
+        class="nav-mobile"
+        id="nav-mobile"
+        role="navigation"
+        aria-label="Menú móvil"
+        aria-hidden="true"
+      >
+        <ul class="nav-mobile__list">
+          <li><a href="#inicio" class="nav-mobile__link">Inicio</a></li>
+          <li><a href="#nosotros" class="nav-mobile__link">Nosotros</a></li>
+          <li><a href="#servicios" class="nav-mobile__link">Servicios</a></li>
+          <li><a href="#objetivos" class="nav-mobile__link">Objetivos</a></li>
+          <li><a href="#ofertas" class="nav-mobile__link">Ofertas</a></li>
+          <li>
+            <a href="#testimonios" class="nav-mobile__link">Testimonios</a>
+          </li>
+          <li><a href="#contacto" class="nav-mobile__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section class="hero" id="inicio" aria-label="Sección principal">
+        <div class="hero__bg-blobs" aria-hidden="true">
+          <div class="blob blob--1"></div>
+          <div class="blob blob--2"></div>
+          <div class="blob blob--3"></div>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <h1 class="hero__title">
+              Disfruta comprar<br />
+              <span class="hero__badge">Abarrotes</span><br />
+              Fácil y Rápido
+            </h1>
+            <p class="hero__desc">
+              En Abarrotes Reyes encontrarás productos básicos, frutas, verduras
+              y alimentos de calidad para tu hogar. Precios accesibles y
+              productos frescos todos los días.
+            </p>
+            <a href="#servicios" class="btn btn--primary">Ir al portal</a>
+          </div>
+
+          <div class="hero__cards" aria-hidden="true">
+            <article
+              class="product-card product-card--main reveal reveal--delay-1"
+            >
+              <div class="product-card__img-wrap">
+                <img
+                  src="assets/grocery_bag.png"
+                  alt="Bolsa de verduras frescas"
+                  class="product-card__img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">
+                  Abarrotes<br /><strong>Verduras</strong>
+                </h3>
+                <p class="product-card__desc">
+                  Verduras frescas seleccionadas diariamente para ofrecer la
+                  mejor calidad.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="product-card product-card--side reveal reveal--delay-2"
+            >
+              <div class="product-card__img-wrap">
+                <img
+                  src="assets/vegetables_transparent.png"
+                  alt="Variedad de frutas frescas"
+                  class="product-card__img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">
+                  Abarrotes<br /><strong>Frutas</strong>
+                </h3>
+                <p class="product-card__desc">
+                  Frutas frescas y naturales ideales para tu alimentación
+                  diaria.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== NOSOTROS ========== -->
+      <section class="nosotros" id="nosotros" aria-labelledby="nosotros-title">
+        <div class="container nosotros__inner">
+          <div class="nosotros__content reveal">
+            <h2 class="section-title" id="nosotros-title">
+              Los <span class="badge-inline">Mejores</span><br />Productos
+            </h2>
+            <p class="section-desc">
+              En Abarrotes Reyes nos enfocamos en ofrecer productos esenciales
+              para el hogar con calidad, frescura y buen precio. Nuestro
+              objetivo es brindar a nuestros clientes confianza y comodidad al
+              momento de realizar sus compras.
+            </p>
+
+            <div class="mission-grid">
+              <article class="mission-card reveal reveal--delay-1">
+                <div class="mission-card__icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="26"
+                    height="26"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </div>
+                <h3 class="mission-card__title">
+                  Nuestra <span class="text-accent">Misión</span>
+                </h3>
+                <p class="mission-card__desc">
+                  Ofrecer productos de abarrotes de calidad y precios accesibles
+                  para todas las familias de nuestra comunidad.
+                </p>
+              </article>
+
+              <article class="mission-card reveal reveal--delay-2">
+                <div class="mission-card__icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="26"
+                    height="26"
+                  >
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </div>
+                <h3 class="mission-card__title">
+                  Nuestra <span class="text-accent">Visión</span>
+                </h3>
+                <p class="mission-card__desc">
+                  Convertirnos en la tienda de abarrotes preferida por nuestros
+                  clientes gracias a nuestra calidad, servicio y confianza.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Badge "+500 Clientes felices" eliminado -->
+          <div class="nosotros__image reveal reveal--delay-1">
+            <img
+              src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=700&q=80&auto=format&fit=crop"
+              alt="Puesto de frutas y verduras frescas en mercado"
+              class="nosotros__img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SERVICIOS ========== -->
+      <section
+        class="servicios"
+        id="servicios"
+        aria-labelledby="servicios-title"
+      >
+        <div class="container">
+          <div class="section-header reveal">
+            <h2
+              class="section-title section-title--center"
+              id="servicios-title"
+            >
+              Los <span class="badge-inline">Servicios</span> Que<br />Ofrecemos
+              Para Ti
+            </h2>
+            <p class="section-desc section-desc--center">
+              Trabajamos para brindarte una mejor experiencia al comprar tus
+              productos de abarrotes, con atención rápida y productos frescos.
+            </p>
+          </div>
+
+          <div class="servicios__grid">
+            <article class="servicio-card reveal reveal--delay-1">
+              <div class="servicio-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="30"
+                  height="30"
+                >
+                  <path
+                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+                  />
+                </svg>
+              </div>
+              <h3 class="servicio-card__title">Productos<br />Frescos</h3>
+              <p class="servicio-card__desc">
+                Seleccionamos frutas, verduras y productos básicos frescos para
+                tu hogar.
+              </p>
+            </article>
+
+            <article class="servicio-card reveal reveal--delay-2">
+              <div class="servicio-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="30"
+                  height="30"
+                >
+                  <path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+              </div>
+              <h3 class="servicio-card__title">Compra<br />Personalizada</h3>
+              <p class="servicio-card__desc">
+                Encuentra fácilmente los productos que necesitas para tu
+                despensa.
+              </p>
+            </article>
+
+            <article class="servicio-card reveal reveal--delay-3">
+              <div class="servicio-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="30"
+                  height="30"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <path d="M8 21h8M12 17v4" />
+                </svg>
+              </div>
+              <h3 class="servicio-card__title">
+                Amplia Variedad<br />de Productos
+              </h3>
+              <p class="servicio-card__desc">
+                Contamos con una gran variedad de productos de abarrotes para tu
+                hogar.
+              </p>
+            </article>
+
+            <article class="servicio-card reveal reveal--delay-4">
+              <div class="servicio-card__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="30"
+                  height="30"
+                >
+                  <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <h3 class="servicio-card__title">Mejor<br />Atención</h3>
+              <p class="servicio-card__desc">
+                Nuestro equipo está listo para ayudarte a encontrar todo lo que
+                necesitas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== OBJETIVOS ========== -->
+      <section
+        class="objetivos"
+        id="objetivos"
+        aria-labelledby="objetivos-title"
+      >
+        <div class="container objetivos__inner">
+          <div class="objetivos__content reveal">
+            <h2 class="section-title" id="objetivos-title">
+              <span class="badge-inline badge-inline--dark">Objetivos</span>
+              De<br />Abarrotes Reyes
+            </h2>
+            <p class="section-desc">
+              Buscamos ofrecer una experiencia de compra sencilla, productos
+              frescos y precios justos para todas las familias de nuestra
+              comunidad.
+            </p>
+          </div>
+
+          <div class="objetivos__list">
+            <div class="objetivo-item-wrap reveal reveal--delay-1">
+              <article class="objetivo-item">
+                <div class="objetivo-item__icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="24"
+                    height="24"
+                  >
+                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                  </svg>
+                </div>
+                <h3 class="objetivo-item__title">Satisfacción al cliente</h3>
+                <p class="objetivo-item__desc">
+                  Trabajamos para brindar el mejor servicio y atención a
+                  nuestros clientes.
+                </p>
+              </article>
+            </div>
+
+            <div
+              class="objetivo-item-wrap objetivo-item-wrap--offset reveal reveal--delay-2"
+            >
+              <article class="objetivo-item">
+                <div class="objetivo-item__icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="24"
+                    height="24"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="12" y1="8" x2="12" y2="12" />
+                    <line x1="12" y1="16" x2="12.01" y2="16" />
+                  </svg>
+                </div>
+                <h3 class="objetivo-item__title">Compra fácil y accesible</h3>
+                <p class="objetivo-item__desc">
+                  Facilitamos la compra de productos esenciales para tu hogar.
+                </p>
+              </article>
+            </div>
+
+            <div class="objetivo-item-wrap reveal reveal--delay-3">
+              <article class="objetivo-item">
+                <div class="objetivo-item__icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="24"
+                    height="24"
+                  >
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                    />
+                  </svg>
+                </div>
+                <h3 class="objetivo-item__title">Calidad y frescura</h3>
+                <p class="objetivo-item__desc">
+                  Seleccionamos cuidadosamente nuestros productos para
+                  garantizar calidad.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== OFERTAS ========== -->
+      <section class="ofertas" id="ofertas" aria-labelledby="ofertas-title">
+        <div class="container ofertas__container">
+          <div class="section-header reveal">
+            <h2 class="section-title section-title--center" id="ofertas-title">
+              Compra Hoy Y<br />
+              <span class="badge-inline">Aprovecha</span> Hasta Un<br />
+              70% De Descuento
+            </h2>
+          </div>
+
+          <div class="ofertas__grid">
+            <article
+              class="oferta-card oferta-card--blue reveal reveal--delay-1"
+            >
+              <div class="oferta-card__text">
+                <span class="oferta-card__label">Oferta del mes</span>
+                <h3 class="oferta-card__title">
+                  Promociones especiales en productos de abarrotes
+                </h3>
+              </div>
+              <div class="oferta-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80&auto=format&fit=crop"
+                  alt="Productos de abarrotes variados"
+                  class="oferta-card__img"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article
+              class="oferta-card oferta-card--dark reveal reveal--delay-2"
+            >
+              <div class="oferta-card__text">
+                <span class="oferta-card__label">Carnes Frescas</span>
+                <h3 class="oferta-card__title">
+                  Productos de carne de calidad a precios accesibles.
+                </h3>
+              </div>
+              <div class="oferta-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80&auto=format&fit=crop"
+                  alt="Carnes frescas de calidad"
+                  class="oferta-card__img"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article
+              class="oferta-card oferta-card--yellow reveal reveal--delay-3"
+            >
+              <div class="oferta-card__text">
+                <span class="oferta-card__label">Frutas frescas</span>
+                <h3 class="oferta-card__title">
+                  Frutas frescas con descuentos especiales para tu hogar
+                </h3>
+              </div>
+              <div class="oferta-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=500&q=80&auto=format&fit=crop"
+                  alt="Frutas frescas con descuento"
+                  class="oferta-card__img"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== TESTIMONIOS ========== -->
+      <section
+        class="testimonios"
+        id="testimonios"
+        aria-labelledby="testimonios-title"
+      >
+        <div class="container testimonios__inner">
+          <div class="testimonios__image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80&auto=format&fit=crop"
+              alt="Repartidor de Abarrotes Reyes con bolsa de productos"
+              class="testimonios__img"
+              loading="lazy"
+            />
+            <div class="testimonios__img-ring" aria-hidden="true"></div>
+          </div>
+
+          <div class="testimonios__content reveal reveal--delay-1">
+            <h2 class="section-title" id="testimonios-title">
+              Lo Que Dicen Nuestros<br /><span class="badge-inline"
+                >Clientes</span
+              >
+            </h2>
+            <p class="section-desc">
+              Nuestros clientes confían en Abarrotes Reyes por la calidad de
+              nuestros productos y la atención que ofrecemos todos los días.
+              Trabajamos para brindar una experiencia de compra sencilla, con
+              productos frescos, precios justos y un servicio amable.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACTO ========== -->
+      <section class="contacto" id="contacto" aria-labelledby="contacto-title">
+        <div class="container contacto__inner">
+          <div class="contacto__info reveal">
+            <h2 class="section-title" id="contacto-title">Contáctanos</h2>
+            <p class="section-desc">
+              Estamos aquí para ayudarte. Escríbenos o visítanos.
+            </p>
+
+            <ul class="contacto__list" aria-label="Información de contacto">
+              <li class="contacto__item">
+                <span class="contacto__icon" aria-hidden="true">✉</span>
+                <a href="mailto:abarrotesreyes@gmail.com" class="contacto__link"
+                  >abarrotesreyes@gmail.com</a
+                >
+              </li>
+              <li class="contacto__item">
+                <span class="contacto__icon" aria-hidden="true">📍</span>
+                <span>Potrero Nuevo, Ver.</span>
+              </li>
+              <li class="contacto__item">
+                <span class="contacto__icon" aria-hidden="true">📞</span>
+                <a href="tel:+525421234560" class="contacto__link"
+                  >+52 542 123 45 60</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contacto__form reveal reveal--delay-1"
+            id="contacto-form"
+            aria-label="Formulario de contacto"
+            novalidate
+          >
+            <div class="form-group">
+              <label class="form-label" for="nombre">Nombre completo</label>
+              <input
+                class="form-input"
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre"
+                autocomplete="name"
+                required
+              />
+              <span
+                class="form-error"
+                id="nombre-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="correo">Correo electrónico</label>
+              <input
+                class="form-input"
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="tu@correo.com"
+                autocomplete="email"
+                required
+              />
+              <span
+                class="form-error"
+                id="correo-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mensaje">Mensaje</label>
+              <textarea
+                class="form-input form-textarea"
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                placeholder="¿En qué podemos ayudarte?"
+                required
+              ></textarea>
+              <span
+                class="form-error"
+                id="mensaje-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar mensaje
+            </button>
+            <p class="form-success" id="form-success" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER — sin suscripción ========== -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a href="#inicio" class="logo" aria-label="Ir al inicio">
+            <span class="logo__text">Abarrotes</span
+            ><span class="logo__accent">Reyes</span>
+          </a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del pie de página">
+          <ul class="footer__nav-list">
+            <li><a href="#inicio" class="footer__nav-link">Inicio</a></li>
+            <li><a href="#nosotros" class="footer__nav-link">Nosotros</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Servicios</a></li>
+            <li><a href="#objetivos" class="footer__nav-link">Objetivos</a></li>
+            <li><a href="#ofertas" class="footer__nav-link">Ofertas</a></li>
+            <li>
+              <a href="#testimonios" class="footer__nav-link">Testimonios</a>
+            </li>
+            <li><a href="#contacto" class="footer__nav-link">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact-row">
+          <span>✉ abarrotesreyes@gmail.com</span>
+          <span>📍 Potrero Nuevo, Ver.</span>
+          <span>📞 +52 542 123 45 60</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
